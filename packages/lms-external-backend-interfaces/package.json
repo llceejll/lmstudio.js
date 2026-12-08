@@ -14,7 +14,7 @@
     "@lmstudio/lms-common": "^0.9.1",
     "@lmstudio/lms-communication": "^0.7.1",
     "@lmstudio/lms-shared-types": "^0.7.1",
-    "zod": "^3.22.4"
+    "zod": "^4.6.6"
   },
   "devDependencies": {
     "@lmstudio/lms-communication-client": "^0.7.1"
